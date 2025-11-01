@@ -1,4 +1,4 @@
-﻿namespace Dogs.DAL.Models;
+﻿namespace Dogs.DAL.Enums;
 
 public enum DogColors
 {
