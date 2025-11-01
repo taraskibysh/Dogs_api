@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dogs.API", "Dogs.API\Dogs.API.csproj", "{2920FD96-2B6F-46A8-9B29-ADE014DF4EA9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dogs.BLL", "Dogs.BLL\Dogs.BLL.csproj", "{2A2DFB78-841D-47CE-B989-9F71F9A0D6C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dogs.DAL", "Dogs.DAL\Dogs.DAL.csproj", "{66D82974-04B8-4347-9EE4-FC46210263F1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2920FD96-2B6F-46A8-9B29-ADE014DF4EA9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2920FD96-2B6F-46A8-9B29-ADE014DF4EA9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2920FD96-2B6F-46A8-9B29-ADE014DF4EA9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2920FD96-2B6F-46A8-9B29-ADE014DF4EA9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2A2DFB78-841D-47CE-B989-9F71F9A0D6C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A2DFB78-841D-47CE-B989-9F71F9A0D6C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A2DFB78-841D-47CE-B989-9F71F9A0D6C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A2DFB78-841D-47CE-B989-9F71F9A0D6C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66D82974-04B8-4347-9EE4-FC46210263F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66D82974-04B8-4347-9EE4-FC46210263F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66D82974-04B8-4347-9EE4-FC46210263F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66D82974-04B8-4347-9EE4-FC46210263F1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
