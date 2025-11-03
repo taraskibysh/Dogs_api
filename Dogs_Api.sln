@@ -6,6 +6,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dogs.BLL", "Dogs.BLL\Dogs.B
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dogs.DAL", "Dogs.DAL\Dogs.DAL.csproj", "{66D82974-04B8-4347-9EE4-FC46210263F1}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dogs.Tests", "Dogs.Tests\Dogs.Tests.csproj", "{51885BD7-5160-46A7-90F1-F070D2D0B653}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -24,5 +26,9 @@ Global
 		{66D82974-04B8-4347-9EE4-FC46210263F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{66D82974-04B8-4347-9EE4-FC46210263F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{66D82974-04B8-4347-9EE4-FC46210263F1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51885BD7-5160-46A7-90F1-F070D2D0B653}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51885BD7-5160-46A7-90F1-F070D2D0B653}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51885BD7-5160-46A7-90F1-F070D2D0B653}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51885BD7-5160-46A7-90F1-F070D2D0B653}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

@@ -8,11 +8,11 @@ public class Dog
     public long Id { get; set; }
     public string Name { get; set; } = null!;
 
-    public List<DogColors> Colors { get; set; } = new();
+    public string? Colors { get; set; }
     
-    public long? TailLenght { get; set; }
+    public long TailLenght { get; set; }
     
-    public long? Weight { get; set; }
+    public long Weight { get; set; }
 
 
 }

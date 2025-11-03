@@ -35,13 +35,8 @@ public class DogsDbContext : DbContext
             entity.Property(d => d.Weight)
                 .HasColumnType("bigint");
 
-            entity.Property(x => x.Colors)
-                .HasConversion(
-                    v => string.Join(",", v), 
-                    v => v.Split(",", StringSplitOptions.None)
-                        .Select(c => Enum.Parse<DogColors>(c)) 
-                        .ToList()
-                );
+            entity.Property(d => d.Colors)
+                .HasColumnType("VARCHAR(200)");
         });
     }
 }
